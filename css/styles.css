@@ -161,7 +161,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
 
 /* Stats */
 .stats { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
-@media (min-width: 720px) { .stats { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 720px) { .stats { grid-template-columns: repeat(4, 1fr); } }
 .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); }
 .stat-value { display: block; font-size: clamp(1.7rem, 1.4rem + 1vw, 2.2rem); font-weight: 750; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .stat-label { display: block; color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
@@ -339,7 +339,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
   .site-header, .skip-link, .filters, .cta-row, .portrait, .site-footer, .case summary::after, .case-link, .analytics-note, .research-request, .request-fallback, .edu-link, .demo-cta, .demo-dialog { display: none !important; }
   .hero, .section { padding: 10pt 0; }
   .lede { color: #222; }
-  .stats { grid-template-columns: repeat(3, 1fr); gap: 6pt; }
+  .stats { grid-template-columns: repeat(4, 1fr); gap: 6pt; }
   .stat, .job, .case, .pillar, .skill-group { box-shadow: none; break-inside: avoid; padding: 8pt; }
   .job[hidden] { display: block !important; }
   .timeline { border-left: 0; padding-left: 0; }

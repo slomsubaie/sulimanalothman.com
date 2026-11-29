@@ -7,7 +7,7 @@ window.CONTENT = {
     {
       org: "SAFCSP",
       orgNote: "Saudi Federation for Cybersecurity, Programming & Drones",
-      role: "Advanced Software Quality Engineer",
+      role: "Lead Software Quality Engineer",
       dates: "Dec 2024 – Present",
       location: "Riyadh",
       tracks: ["assure", "lead"],
@@ -18,29 +18,6 @@ window.CONTENT = {
         "Review peers’ test cases and coach junior testers on test design and execution.",
         "Apply PDCA continuous improvement to the testing process and use AI agents and models across test design, automation and performance work."
       ]
-    },
-    {
-      org: "Rimal Hill 2 Homeowners Association",
-      role: "President (elected)",
-      dates: "Jun 2025 – Present",
-      location: "Riyadh",
-      tracks: ["lead"],
-      highlights: [
-        "Elected by a majority of homeowners to represent the owners of all 78 apartments in the complex.",
-        "Manage an annual budget of SAR 480,000 and closed the fiscal year with a surplus of more than SAR 50,000.",
-        "Negotiated with property-management and operations & maintenance companies, saving each of the 78 units SAR 1,000–1,500.",
-        "Hold contractors accountable to their agreed duties, run owners’ meetings and votes, and make the final call on decisions for the complex.",
-        "Designed and built Jamaiaty (جمعيتي), an Arabic-first, multi-tenant platform for homeowners associations (web, iOS and Android), covering the document archive, vendor price comparison, budgets, role-based access and approval-gated support. (***Not yet published due to important data-fetch challenges***)"
-      ],
-      // Demo videos are Unlisted on YouTube; `id` is the part after youtu.be/ or watch?v=.
-      demo: {
-        name: "Jamaiaty",
-        nameAr: "جمعيتي",
-        videos: {
-          en: { id: "gnBrvXj6zN8", label: "English", duration: "3:47" },
-          ar: { id: "ze6l8gkj338", label: "العربية", duration: "5:10" }
-        }
-      }
     },
     {
       org: "SAMI Advanced Electronics",
@@ -115,14 +92,6 @@ window.CONTENT = {
       problem: "Teams didn’t know how much load their systems could take before failing.",
       action: "Designed load, stress and spike tests and increased concurrency (typically 300–900 users) until systems hung and requests failed at a 100% error rate.",
       result: "Gave stakeholders measured failure points and written recommendations, so capacity risk is visible before it becomes an outage."
-    },
-    {
-      title: "Running a SAR 480K community budget",
-      context: "Rimal Hill 2 HOA · elected President",
-      metric: "SAR 50K+ surplus",
-      problem: "78 apartment owners needed fair, transparent management of shared services, contractors and money.",
-      action: "Re-negotiated every property-management and O&M contract on price and service level, held vendors to their obligations, and put decisions to owners’ votes.",
-      result: "Saved each unit SAR 1,000–1,500, closed the fiscal year more than SAR 50,000 in surplus, and built a digital archive for the association’s records."
     },
     {
       title: "Automdjango: an open-source test framework",
